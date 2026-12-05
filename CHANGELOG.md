@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.1a1](https://github.com/TigreGotico/temporalis/tree/0.4.1a1) (2026-12-05)
+
+[Full Changelog](https://github.com/TigreGotico/temporalis/compare/0.4.0a2...0.4.1a1)
+
+**Merged pull requests:**
+
+- fix\(ci\): retire the dead license\_tests workflow, the shared license check already runs [\#9](https://github.com/TigreGotico/temporalis/pull/9) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.4.0a2](https://github.com/TigreGotico/temporalis/tree/0.4.0a2) (2026-07-30)
 
 [Full Changelog](https://github.com/TigreGotico/temporalis/compare/0.4.0a1...0.4.0a2)
