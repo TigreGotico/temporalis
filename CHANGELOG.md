@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.1a2](https://github.com/TigreGotico/temporalis/tree/0.4.1a2) (2026-12-05)
+
+[Full Changelog](https://github.com/TigreGotico/temporalis/compare/0.4.1a1...0.4.1a2)
+
+**Merged pull requests:**
+
+- ci: delete the two legacy workflows the shared callers replaced [\#10](https://github.com/TigreGotico/temporalis/pull/10) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.4.1a1](https://github.com/TigreGotico/temporalis/tree/0.4.1a1) (2026-12-05)
 
 [Full Changelog](https://github.com/TigreGotico/temporalis/compare/0.4.0a2...0.4.1a1)
